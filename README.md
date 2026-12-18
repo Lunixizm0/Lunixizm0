@@ -12,6 +12,7 @@ Finder of CVE-2026-92083 a high-severity (CVSS 3.1: 7.8) missing authorization v
 
 Check it out:
 
+| [Writeup](https://github.com/Lunixizm0/security-research/blob/main/pardus-ecosystem/pardus-image-writer/CVE-2026-92083-LPE.md) |
 | [CVE.org](https://www.cve.org/CVERecord?id=CVE-2026-92083) | 
 [TR-CERT / USOM](https://siberguvenlik.gov.tr/guvenlik-bildirimleri/detay/tr-26-1532) | 
 [NVD](https://nvd.nist.gov/vuln/detail/cve-2026-92083) | 
